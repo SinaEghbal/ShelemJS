@@ -59,3 +59,7 @@
 - **Invariants:** Total points per round, and total cards in the deck.
 - **Simulation:** Hundreds of random games, asserting no exceptions.
 - **Protocol:** Fake WebSocket clients sending garbage, stale, out-of-turn and duplicate messages, and dropping and reconnecting mid-phase.
+
+## 10. Build
+- **Installing dependencies:** npm install
+- **Test*:** npm test/npx vitest deck.test.js

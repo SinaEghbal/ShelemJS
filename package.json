@@ -1,0 +1,11 @@
+{
+  "name": "shelemjs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
